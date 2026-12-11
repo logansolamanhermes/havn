@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<rect width="1600" height="900" fill="#F8FAFC"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#EAB308">FIG 06.2 — Z-DEPTH FRAMING · THREE PLANES</text>
+<rect x="120" y="140" width="1360" height="420" fill="#FFFFFF" stroke="#3D4A63" stroke-width="2"/>
+<text x="140" y="176" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#0F172A" text-anchor="start" font-weight="600">BACKGROUND · RIDGE</text>
+<rect x="420" y="300" width="760" height="420" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+<text x="440" y="336" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#0F172A" text-anchor="start" font-weight="600">MIDGROUND · SUBJECT</text>
+<rect x="120" y="560" width="1360" height="220" fill="#FFFFFF" stroke="#EAB308" stroke-width="4"/>
+<text x="140" y="596" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#0F172A" text-anchor="start" font-weight="600">FOREGROUND · TERRAIN ≥18%</text>
+<circle cx="800" cy="510" r="75" fill="none" stroke="#0F172A" stroke-width="7.5"/><path d="M 725 493 Q 762 481 800 493 T 875 493" fill="none" stroke="#EAB308" stroke-width="6.0"/><path d="M 725 527 Q 762 515 800 527 T 875 527" fill="none" stroke="#EAB308" stroke-width="6.0"/>
+<text x="64" y="850" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#3D4A63" text-anchor="start" font-weight="400">THREE PLANES · SUBJECT SHARP THROUGH THE PORTAL · FOREGROUND OUT OF FOCUS</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img">
+<rect width="1600" height="500" fill="#F8FAFC"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#EAB308">FIG 02.1 — PRIMARY HORIZONTAL LOCKUP</text>
+<rect x="64" y="86" width="1472" height="330" fill="none" stroke="#CBD5E1" stroke-width="0.75"/>
+<circle cx="330" cy="250" r="75" fill="none" stroke="#0F172A" stroke-width="7.5"/><path d="M 255 233 Q 292 221 330 233 T 405 233" fill="none" stroke="#EAB308" stroke-width="6.0"/><path d="M 255 267 Q 292 255 330 267 T 405 267" fill="none" stroke="#EAB308" stroke-width="6.0"/>
+<text x="420" y="300" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="150" letter-spacing="-4" fill="#0F172A" text-anchor="start" font-weight="800">HAVN</text>
+<text x="840" y="200" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="40" fill="#0F172A">®</text>
+<line x1="330" y1="350" x2="420" y2="350" stroke="#EAB308" stroke-width="2"/><line x1="330" y1="344" x2="330" y2="356" stroke="#EAB308" stroke-width="2"/><line x1="420" y1="344" x2="420" y2="356" stroke="#EAB308" stroke-width="2"/><text x="375" y="374" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#EAB308" text-anchor="middle" font-weight="400">0.5X</text>
+<text x="64" y="478" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#3D4A63" text-anchor="start" font-weight="400">PORTAL 0.5X LEFT OF WORDMARK · OPTICALLY CENTRED TO CAP-CENTRE · MIN. 16 PX / 6 MM</text>
+</svg>

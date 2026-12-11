@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600" role="img">
+<rect width="1600" height="600" fill="#F8FAFC"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#EAB308">FIG 09.1 — CO-BRAND LOCKUP</text>
+<circle cx="300" cy="300" r="65" fill="none" stroke="#0F172A" stroke-width="6.5"/><path d="M 235 285 Q 268 275 300 285 T 365 285" fill="none" stroke="#EAB308" stroke-width="5.2"/><path d="M 235 315 Q 268 304 300 315 T 365 315" fill="none" stroke="#EAB308" stroke-width="5.2"/>
+<text x="380" y="340" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="110" letter-spacing="-3" fill="#0F172A" text-anchor="start" font-weight="800">HAVN</text>
+<rect x="723" y="180" width="4" height="240" fill="#EAB308"/>
+<rect x="803" y="220" width="420" height="160" fill="none" stroke="#3D4A63" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="1013" y="290" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="20" letter-spacing="1.5" fill="#3D4A63" text-anchor="middle" font-weight="400">PARTNER</text>
+<text x="1013" y="320" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#3D4A63" text-anchor="middle" font-weight="400">LOCKUP HERE</text>
+<text x="64" y="540" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#3D4A63" text-anchor="start" font-weight="400">CO-BRAND · DIVIDER FULL CAP-HEIGHT · PARTNER NEVER ABOVE THE PORTAL</text>
+</svg>

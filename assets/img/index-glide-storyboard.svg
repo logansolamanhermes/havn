@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#F8FAFC"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#EAB308">FIG 07.1 — INDEX GLIDE · STORYBOARD</text>
+<rect x="64" y="100" width="348" height="420" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/><rect x="64" y="100" width="348" height="8" fill="#EAB308"/><rect x="294" y="120" width="106" height="30" fill="none" stroke="#EAB308" stroke-width="2"/><text x="347" y="141" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="2" fill="#EAB308" text-anchor="middle">LEDGER</text>
+<line x1="104" y1="180" x2="372" y2="180" stroke="#EAB308" stroke-width="3"/>
+<text x="238" y="300" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="26" letter-spacing="4" fill="#0F172A" text-anchor="middle">SQUALL.</text>
+<text x="84" y="480" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#0F172A" text-anchor="start" font-weight="400">FRAME 1 · ENTER</text>
+<rect x="444" y="100" width="348" height="420" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/><rect x="444" y="100" width="348" height="8" fill="#EAB308"/><rect x="674" y="120" width="106" height="30" fill="none" stroke="#EAB308" stroke-width="2"/><text x="727" y="141" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="2" fill="#EAB308" text-anchor="middle">LEDGER</text>
+<line x1="484" y1="240" x2="752" y2="240" stroke="#EAB308" stroke-width="3"/>
+<text x="618" y="320" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="26" letter-spacing="4" fill="#0F172A" text-anchor="middle">SQUALL.</text>
+<text x="464" y="480" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#0F172A" text-anchor="start" font-weight="400">FRAME 2 · HOLD</text>
+<rect x="824" y="100" width="348" height="420" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/><rect x="824" y="100" width="348" height="8" fill="#EAB308"/><rect x="1054" y="120" width="106" height="30" fill="none" stroke="#EAB308" stroke-width="2"/><text x="1107" y="141" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="2" fill="#EAB308" text-anchor="middle">LEDGER</text>
+<line x1="864" y1="300" x2="1132" y2="300" stroke="#EAB308" stroke-width="3"/>
+<text x="998" y="340" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="26" letter-spacing="4" fill="#0F172A" text-anchor="middle">SQUALL.</text>
+<text x="844" y="480" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#0F172A" text-anchor="start" font-weight="400">FRAME 3 · GLIDE</text>
+<rect x="1204" y="100" width="348" height="420" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/><rect x="1204" y="100" width="348" height="8" fill="#EAB308"/><rect x="1434" y="120" width="106" height="30" fill="none" stroke="#EAB308" stroke-width="2"/><text x="1487" y="141" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="2" fill="#EAB308" text-anchor="middle">LEDGER</text>
+<line x1="1244" y1="360" x2="1512" y2="360" stroke="#EAB308" stroke-width="3"/>
+<text x="1378" y="360" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="26" letter-spacing="4" fill="#0F172A" text-anchor="middle">SQUALL.</text>
+<text x="1224" y="480" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#0F172A" text-anchor="start" font-weight="400">FRAME 4 · SEAL</text>
+<text x="64" y="640" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#3D4A63" text-anchor="start" font-weight="400">INDEX GLIDE · FOUR BEATS · TICK TRAVELS LEFT TO RIGHT, MANTRA HOLDS CENTRE</text>
+</svg>
